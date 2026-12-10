@@ -216,5 +216,23 @@ footer .btn.primary{background:var(--cream);color:var(--dark)}
 </div>
 <div class="foot"><span>Ernesto Escobar Márquez · Mérida, Venezuela (GMT-4)</span><span>Built for people. Legible to machines.</span></div>
 </div></footer>
+<script>
+document.querySelectorAll('a[href^="/cv/"][download]').forEach(function(a){
+  a.addEventListener('click', async function(e){
+    e.preventDefault();
+    try{
+      const r = await fetch(a.getAttribute('href') + '.b64');
+      const b64 = (await r.text()).replace(/\s/g,'');
+      const bin = atob(b64); const bytes = new Uint8Array(bin.length);
+      for(let i=0;i<bin.length;i++) bytes[i]=bin.charCodeAt(i);
+      const url = URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));
+      const t = document.createElement('a');
+      t.href=url; t.download=a.getAttribute('href').split('/').pop();
+      document.body.appendChild(t); t.click(); t.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),4000);
+    }catch(err){ window.location.href = a.getAttribute('href') + '.b64'; }
+  });
+});
+</script>
 </body>
 </html>
