@@ -1,0 +1,51 @@
+# Ernesto Escobar Márquez
+
+> Web Solutions Architect · AI Automation & Agents · SEO/GEO/AEO. Built for people. Legible to machines.
+
+Ernesto Escobar Márquez is a Web Solutions Architect based in Mérida, Venezuela (GMT-4), working remotely with international clients. 10+ years building web systems since 2014. He governs e-commerce platforms, automates them with AI agents, and makes them visible to Google and to AI engines.
+
+## Verified results (AP Printing Corp, apprinting.com, 2021–present)
+- Catalog governed: 5,137 products (OnPrintShop)
+- Mobile performance: +72% (PageSpeed Insights A/B, 12 runs); Total Blocking Time 1,557 ms → 123 ms (−92%); desktop performance +58%
+- SEO census: 5,137 product pages audited, 0 errors; 2,627 pages with aligned JSON-LD; llms.txt / llms-full.txt deployed
+- Google Merchant Center: 1,458-product feed, 0 duplicates; 1,554 managed offers; approval 5/5 across five US destinations
+- Automation: checkpointed Python/Playwright pipelines, 84 runbooks, SHA-256-verifiable backups
+- 50+ competitive pricing analyses identifying US$9,875 in savings
+
+## Career
+- AP Printing Corp (Jan 2021–present): hired as HTML/CSS programmer; evolved through JavaScript and OnPrintShop CMS governance, code-based automation, and currently AI-agent automation plus SEO/GEO.
+- Consejo Nacional Electoral, Venezuela (Jun 2017–Mar 2024): institutional web systems; concurrent with AP Printing 2021–2024.
+
+## Services
+- Web platforms & e-commerce architecture and governance
+- AI automation & agents (agent workflows, Python/Playwright pipelines, runbooks)
+- SEO / GEO / AEO visibility (technical SEO at catalog scale, structured data, llms.txt, Merchant Center, Search Console, GA4)
+
+## Selected work
+- Weekend Jumpers (2025): https://weekendjumpers.com
+- Micro Ink Beauty (2024): https://microinkbeauty.com
+- Kambu Pizza (2024): https://kambupizza.com
+- Owen's Mobile Auto Repair (2024): https://owensmobileautorepairservices.com
+
+## Contact
+- Email: escobarmernestoe@gmail.com
+- LinkedIn: https://www.linkedin.com/in/eeem77/
+- GitHub: https://github.com/eeem77
+- CV (EN): https://docs.google.com/document/d/1vvXXe_H8t_06PumtnMD4PnkJ6IPT_l4rjx24-9y1sg4/edit
+- CV (ES): https://docs.google.com/document/d/1WdOuwaPCR27V4OS2vy31y5Q_vVYcEI4Vc0Lw3fvCItQ/edit
+
+## Languages
+Technical English (reading and documentation); conversational English in progress. Native Spanish.
+
+## Stack by specialty
+- AI & Automation: AI agents, LLMs, RAG, Dify, Crisp, Make, Python, Playwright
+- SEO / GEO / AEO: technical SEO, JSON-LD (Product/Offer/FAQPage/BreadcrumbList), llms.txt, Google Merchant Center, Search Console, GA4
+- Web & Data: TypeScript, React, Astro, Next.js, Node.js, Express, NestJS, PHP/Laravel, Java, PostgreSQL, MySQL, MongoDB, Tailwind CSS
+- Quality & Operations: Git/GitHub, Docker, CI/CD, SCRUM, WAF/CSRF/CSP/SSL, SHA-256-verifiable backups, rollback, runbooks
+
+## Education
+- T.S.U. en Informática, Instituto Universitario de Tecnología Dr. Cristóbal Mendoza (Jul 2016)
+- Web development & Python training, Academia de Software Libre (May 2013)
+
+## Positioning
+"Built for people. Legible to machines." Platforms that perform for humans and that search engines and AI engines can read, understand and cite. Evidence first: every claim on this site is measured, with source and baseline.
